@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOLDEN HORIZONT CURSOS PROFISSIONALIZANTES</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#001A33;
+      --brand-light:#003366;
+      --gold:#d4af37;
+      --bg:#f7f9fc;
+      --text:#1a1a1a;
+      --muted:#6b7280;
+      --radius:16px;
+      --shadow:0 8px 24px rgba(0,0,0,0.08);
+      font-family:'Poppins',sans-serif;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--text);} 
+
+    /* FLOATING WHATSAPP */
+    .whatsapp-btn{
+      position:fixed;
+      bottom:22px;
+      right:22px;
+      width:64px;
+      height:64px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      box-shadow:0 6px 20px rgba(0,0,0,0.25);
+      z-index:999;
+    }
+    .whatsapp-btn img{width:38px;}
+
+    /* MOBILE MENU */
+    .mobile-menu{display:none;cursor:pointer;font-size:30px;color:var(--brand);}
+    @media(max-width:600px){
+      nav ul{display:none}
+      .mobile-menu{display:block}
+      nav ul.open{display:flex;flex-direction:column;gap:14px;background:white;padding:20px;position:absolute;top:70px;right:20px;border-radius:var(--radius);box-shadow:var(--shadow);}
+    }
+
+    /* HEADER */
+    header{
+      position:sticky;top:0;z-index:50;
+      background:#0d1b2a;
+      border-bottom:1px solid #0d1b2a;
+      box-shadow:0 2px 6px rgba(0,0,0,0.25);
+    }
+    .container{max-width:1180px;margin:0 auto;padding:22px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand .logo{width:50px;height:50px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:var(--shadow)}
+
+    nav ul{display:flex;gap:24px;list-style:none}
+    nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:15px;transition:.25s}
+    nav a:hover{color:var(--gold)}
+    .cta{padding:12px 20px;background:var(--gold);color:#fff;border-radius:var(--radius);text-decoration:none;font-weight:700;transition:.25s}
+    .cta:hover{opacity:.85}
+
+    /* HERO */
+    .hero{padding:70px 0;display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center}
+    .eyebrow{background:var(--gold);color:white;padding:6px 14px;border-radius:20px;font-weight:700}
+    h1{font-size:44px;line-height:1.1;color:var(--brand);margin-bottom:16px}
+    p.lead{font-size:18px;color:var(--muted);margin-bottom:22px}
+
+    /* CARDS */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:20px}
+    .card{background:white;padding:18px;border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;transition:.3s}
+    .card:hover{transform:translateY(-4px)}
+    .card img{width:100%;height:150px;border-radius:var(--radius);object-fit:cover}
+    .card h3{color:var(--brand)}
+
+    .pill{background:var(--brand-light);color:white;padding:6px 10px;border-radius:999px;font-size:13px;font-weight:600}
+
+    /* GRID CURSOS */
+    .grid-cursos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:26px}
+
+    /* FOOTER */
+    footer{margin-top:60px;background:#0d1b2a;color:#fff;padding:40px 0}
+    footer p{color:#cbd5e1;font-size:14px}
+
+  /* SCROLL ANIMAÇÃO */
+    .reveal{opacity:0;transform:translateX(60px);transition:all .9s ease}
+    .reveal.active{opacity:1;transform:translateX(0)}
+  /* ANIMAÇÃO DE TÍTULOS */
+    h1.reveal-title, h2.reveal-title, h3.reveal-title{
+      opacity:0;
+      transform:translateY(40px);
+      transition:all .9s ease;
+    }
+    h1.reveal-title.active, h2.reveal-title.active, h3.reveal-title.active{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* HEADER ANIMATION */
+    header.shrink{
+      padding:10px 0 !important;
+      background:#0b1826 !important;
+      box-shadow:0 3px 10px rgba(0,0,0,0.35);
+      transition:all .3s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/5591984695973" class="whatsapp-btn" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+  </a>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" style="background:none;box-shadow:none;padding:0;width:auto;height:auto;border-radius:0">
+  <img src="/mnt/data/LOGOTIPO (1)_updated (1).png" alt="Golden Horizont Logo" style="height:50px;object-fit:contain;">
+</div>
+        <div>
+          <strong style="color:white">GOLDEN HORIZONT</strong><br>
+          <span style="font-size:12px;color:white">Cursos Profissionalizantes</span>
+        </div>
+      </div>
+
+      <nav>
+        <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        <ul id="menu">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta" href="https://wa.me/5591984695973" target="_blank">Fale no WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        
+        <h1 class="reveal-title">Formações rápidas, modernas e focadas no mercado</h1>
+        <p class="lead">Cursos presenciais atualizados, com professores especialistas e certificação válida.</p>
+
+        <div class="cards">
+          <article class="card reveal" onclick="location.href='curso-informatica.html'" style="cursor:pointer;">
+            <img src="/mnt/data/INFORMATICA.png" alt="Informática">
+            <h3>Informática Profissional</h3>
+            <p>Domine softwares essenciais e prepare-se para o mercado.</p>
+            <span class="pill">Presencial</span>
+          </article>
+
+          <article class="card reveal" onclick="location.href='curso-operador-caixa.html'" style="cursor:pointer;">
+            <img src="/mnt/data/OPERADOR DE CAIXA.png" alt="Operador de Caixa">
+            <h3>Operador de Caixa</h3>
+            <p>Rotinas de atendimento e controle financeiro.</p>
+            <span class="pill">Presencial</span>
+          </article>
+
+          <article class="card reveal" onclick="location.href='curso-excel-avancado.html'" style="cursor:pointer;">
+            <img src="/mnt/data/EXCEL AVANÇADO.png" alt="Excel Avançado">
+            <h3>Excel Avançado</h3>
+            <p>Fórmulas, dashboards e análise de dados.</p>
+            <span class="pill">Presencial</span>
+          </article>
+        </div>
+      </div>
+
+      <div style="background:white;padding:30px;border-radius:var(--radius);box-shadow:var(--shadow);text-align:center">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="90" style="margin-bottom:14px">
+        <h2 class="reveal-title" style="color:var(--brand); margin-top:10px;">Você se matricula em um curso e ganha outro!</h2>
+        <p style="color:var(--text);font-size:16px;margin-top:10px;">
+          Na Golden Horizont, pensamos no seu futuro profissional. Ao fazer seu curso,
+          você ganha gratuitamente um curso completo de <strong>Gestão Profissional e Pessoal</strong>
+          para impulsionar sua carreira.
+        </p>
+</div>
+
+<!-- CURSOS ADICIONAIS -->
+<section id="mais-cursos" style="margin-top:40px;">
+  <h2 style="color:var(--brand);margin-bottom:20px;">Mais Cursos</h2>
+
+  <div class="cards">
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/photoshop/800/400" alt="Adobe Photoshop">
+      <h3>Adobe Photoshop</h3>
+      <p>Edição de imagens, manipulação, recorte e tratamento profissional.</p>
+      <span class="pill">Presencial</span>
+    </article>
+
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/ia/800/400" alt="Inteligência Artificial">
+      <h3>Inteligência Artificial</h3>
+      <p>Ferramentas modernas de IA, automações e produtividade.</p>
+      <span class="pill">Presencial</span>
+    </article>
+
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/3dsmax/800/400" alt="3DS Max">
+      <h3>3DS Max – Computação Gráfica</h3>
+      <p>Modelagem 3D, texturização e renderização para projetos.</p>
+      <span class="pill">Presencial</span>
+    </article>
+  </div>
+  <!-- Cursos incorporados -->
+  <div class="cards" style="margin-top:30px;">
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/admin/800/400" alt="Administrativo Informatizado">
+      <h3>Administrativo Informatizado</h3>
+      <p>Rotinas administrativas, documentos e ferramentas digitais.</p>
+      <span class="pill">Profissionalizante</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/digitacao/800/400" alt="Digitação Profissional">
+      <h3>Digitação Profissional</h3>
+      <p>Aprimore velocidade e precisão na digitação com técnicas práticas.</p>
+      <span class="pill">Informática</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/illustrator/800/400" alt="Adobe Illustrator">
+      <h3>Adobe Illustrator</h3>
+      <p>Design vetorial para criação de logos e gráficos profissionais.</p>
+      <span class="pill">Design Gráfico</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/photoshop2/800/400" alt="Adobe Photoshop">
+      <h3>Adobe Photoshop</h3>
+      <p>Tratamento, edição e manipulação profissional de imagens.</p>
+      <span class="pill">Design Gráfico</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/canva/800/400" alt="Canva Profissional">
+      <h3>Canva Profissional</h3>
+      <p>Criação de artes profissionais para redes sociais e negócios.</p>
+      <span class="pill">Design</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/3d/800/400" alt="3DS Max">
+      <h3>3DS Max – Computação Gráfica</h3>
+      <p>Modelagem 3D, iluminação e renderização para projetos visuais.</p>
+      <span class="pill">Computação Gráfica</span>
+    </article>
+    <article class="card reveal">
+      <img src="https://picsum.photos/seed/ia-course/800/400" alt="Inteligência Artificial">
+      <h3>Inteligência Artificial</h3>
+      <p>Ferramentas de IA para automações, criação e produtividade.</p>
+      <span class="pill">Tecnologia</span>
+    </article>
+  </div>
+</section>
+
+</section>
+
+
+
+<footer>
+  <div class="container" style="text-align:center">
+    <strong>GOLDEN HORIZONT CURSOS PROFISSIONALIZANTES</strong>
+    <p>Rua Primo Ribeiro S/N — Em frente à Assembleia de Deus — Vila Arraial do Caeté — Ourém/PA</p>
+    <p>© 2025 — Todos os direitos reservados</p>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById('menu').classList.toggle('open');
+}
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('.reveal').forEach(el=>{
+    const top = el.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight - 100;
+    if(top < windowHeight){ el.classList.add('active'); }
+  });
+});
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('.reveal-title').forEach(el=>{
+    const top = el.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight - 120;
+    if(top < windowHeight){ el.classList.add('active'); }
+  });
+
+  // HEADER SHRINK
+  const header = document.querySelector('header');
+  if(window.scrollY > 60){ header.classList.add('shrink'); }
+  else{ header.classList.remove('shrink'); }
+});
+</script>
+
+</body>
+</html>
