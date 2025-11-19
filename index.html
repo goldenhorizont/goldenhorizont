@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOLDEN HORIZONT CURSOS PROFISSIONALIZANTES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#001f3f; /* azul marinho */ /* azul principal */
+      --muted:#d4af37; /* dourado suave para detalhes */
+      --gray-100:#ffffff; /* branco */
+      --card-bg:#ffffff;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#001f3f 0%, #0a2f5c 100%);color:#111827;}
+    header{backdrop-filter:blur(6px);position:sticky;top:0;z-index:40;background:#ffffff;border-bottom:1px solid rgba(15,23,42,0.04)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#6ea8fe);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+    nav a{text-decoration:none;color:var(--muted);font-weight:600}
+    .cta{padding:10px 14px;background:var(--brand);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{padding:60px 0;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+    .eyebrow{display:inline-block;background:rgba(15,110,253,0.08);color:var(--brand);padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    h1{font-size:36px;margin:6px 0 12px;line-height:1.05;color:#ffffff}
+    h2{color:#ffffff}
+    h3{color:#ffffff}
+    p.lead{color:var(--muted);margin:0 0 20px}
+    .search{display:flex;gap:8px}
+    .search input{flex:1;padding:12px;border-radius:10px;border:1px solid #e6eef8}
+    .search button{padding:12px 16px;border-radius:10px;border:0;background:var(--brand);color:#fff;font-weight:700}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card-bg);border-radius:14px;padding:16px;box-shadow:0 6px 18px rgba(15,23,42,0.06);display:flex;flex-direction:column;gap:12px}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+    .card h3{margin:0;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+    .pill{background:#f3f4f6;padding:6px 8px;border-radius:999px;font-weight:700;font-size:13px}
+
+    /* Cursos section */
+    section#cursos{padding:40px 0}
+    .grid-cursos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+
+    /* footer */
+    footer{padding:40px 0;color:var(--muted)}
+
+    /* responsive */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .cards{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:560px){
+      nav ul{display:none}
+      .cards{grid-template-columns:1fr}
+      .brand .text{display:none}
+      .container{padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">GH</div>
+        <div class="text">
+          <div style="font-weight:800">GOLDEN HORIZONT<br>CURSOS PROFISSIONALIZANTES</div>
+          <div style="font-size:12px;color:var(--muted)">Aprenda com qualidade</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        </nav>
+
+    <a href="https://instagram.com/" target="_blank" style="display:inline-block;margin-top:20px;font-size:28px;text-decoration:none;color:#d4af37;">
+    &#xf16d;
+</a>
+
+<nav>
+</nav>
+      <a class="cta" href="#cursos">Quero estudar</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <span class="eyebrow" style="background:#ffffff;color:#001f3f;padding:6px 16px;border-radius:20px;font-weight:700;">Novidade</span>
+        
+        <h1>Formações práticas e rápidas para sua carreira</h1>
+        <p class="lead">Cursos presenciais com conteúdo atualizado, professores especialistas e certificação.</p>
+        
+
+        <div class="cards" aria-hidden="false">
+          <article class="card">
+            <img src="/mnt/data/INFORM%C3%81TICA.png" alt="Aula de informática em laboratório">
+            <h3>INFORMÁTICA</h3>
+            <p>Aprenda a utilizar os principais softwares e esteja preparado para se destacar no mercado de trabalho!</p>
+            <div class="meta"><span class="pill">Presencial</span></div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/2/800/400" alt="Curso 2">
+            <h3>Operador de Caixa</h3>
+            <p>Aprenda rotinas de atendimento, abertura e fechamento de caixa, conferência e práticas do comércio.</p>
+            <div class="meta"><span class="pill">Presencial</span></div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/3/800/400" alt="Curso 3">
+            <h3>Excel Avançado</h3>
+            <p>Domine fórmulas, funções, dashboards, gráficos e recursos avançados para o mercado de trabalho.</p>
+            <div class="meta"><span class="pill">Presencial</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="bonus" style="margin-top:40px;background:#ffffff;padding:24px;border-radius:14px;box-shadow:0 6px 18px rgba(15,23,42,0.06);text-align:center;">
+  <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Bônus" style="width:90px;margin-bottom:16px;">
+  <h2 style="color:#001f3f;margin-top:0;">Você se matricula em um curso e ganha outro!</h2>
+  <p style="color:#001f3f;font-size:16px;max-width:720px;margin:0 auto 16px;">
+    Na Golden Horizont, pensamos no seu futuro profissional. Por isso, ao fazer seu curso,
+    você recebe gratuitamente um curso completo de <strong>Gestão Profissional e Pessoal</strong>
+    para impulsionar sua entrada no mercado de trabalho.
+  </p>
+  </div>
+</div>
+
+    </section>
+
+    <section id="cursos">
+      <h2>Todos os cursos</h2>
+        <div class="search" style="margin-top:16px;max-width:480px">
+          <input type="search" placeholder="Buscar cursos" aria-label="Buscar cursos">
+          <button>Buscar</button>
+        </div>
+      <p style="color:var(--muted);margin-top:6px">Escolha por área, formato ou preço.</p>
+
+      <div class="grid-cursos" style="margin-top:18px">
+        <article class="card">
+          <img src="https://picsum.photos/seed/admin/800/400" alt="Administrativo Informatizado">
+          <h3>Administrativo Informatizado</h3>
+          <p>Rotinas administrativas, documentos, atendimento e organização profissional.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/digitacao/800/400" alt="Digitação Profissional">
+          <h3>Digitação</h3>
+          <p>Desenvolva velocidade e precisão na digitação com técnicas práticas.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/canva/800/400" alt="Canva Profissional">
+          <h3>Canva – Profissionalizante</h3>
+          <p>Criação de artes, anúncios, posts e materiais profissionais com Canva.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/illustrator/800/400" alt="Adobe Illustrator">
+          <h3>Adobe Illustrator</h3>
+          <p>Design vetorial, logotipos, ilustrações e composição visual profissional.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/photoshop/800/400" alt="Photoshop">
+          <h3>Adobe Photoshop</h3>
+          <p>Edição de imagens, manipulação, recorte, tratamento e efeitos visuais.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/ia/800/400" alt="Inteligência Artificial">
+          <h3>Inteligência Artificial</h3>
+          <p>Ferramentas de IA, automações, geração de imagens e produtividade.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/3dmax/800/400" alt="3DS Max">
+          <h3>3DS Max – Computação Gráfica</h3>
+          <p>Modelagem 3D, texturização e renderização para projetos visuais.</p>
+          <div class="meta"><span class="pill">Presencial</span></div>
+        </article>
+      </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/11/800/400" alt="Curso B">
+          <h3>Curso B — Título</h3>
+          <p>Descrição curta do curso, público-alvo e duração.</p>
+          <div class="meta"><span class="pill">20 horas</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/12/800/400" alt="Curso C">
+          <h3>Curso C — Título</h3>
+          <p>Descrição curta do curso, público-alvo e duração.</p>
+          <div class="meta"><span class="pill">Híbrido</span></div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/seed/13/800/400" alt="Curso D">
+          <h3>Curso D — Título</h3>
+          <p>Descrição curta do curso, público-alvo e duração.</p>
+          <div class="meta"><span class="pill">Online</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre" style="padding-top:36px">
+      <h2>Sobre nós</h2>
+      <p style="color:var(--muted);max-width:720px">Somos uma instituição comprometida com o ensino prático e atualizado. Nossa missão é conectar alunos a oportunidades reais no mercado de trabalho.</p>
+    </section>
+
+    <section id="contato" style="padding-top:36px">
+      <h2>Fale conosco</h2>
+      <form style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px">
+        <input type="text" placeholder="Seu nome" style="padding:12px;border-radius:10px;border:1px solid #e6eef8" />
+        <input type="email" placeholder="Seu e-mail" style="padding:12px;border-radius:10px;border:1px solid #e6eef8" />
+        <textarea placeholder="Mensagem" style="grid-column:1/3;padding:12px;border-radius:10px;border:1px solid #e6eef8;min-height:120px"></textarea>
+        <button type="submit" style="grid-column:1/3;padding:12px;border-radius:10px;border:0;background:var(--brand);color:#fff;font-weight:700">Enviar mensagem</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>GOLDEN HORIZONT CURSOS PROFISSIONALIZANTES</strong>
+          <div style="color:var(--muted);font-size:14px">Rua Primo Ribeiro S/N — Em frente à Assembleia de Deus — Vila Arraial do Caeté — Ourém/PA</div>
+        </div>
+        <div style="color:var(--muted);font-size:14px">© " + new Date().getFullYear() + " Instituto — Todos os direitos reservados</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle (simples) - caso queira expandir
+    // Observação: este template é estático. Para torná-lo dinâmico, conecte a um CMS ou a APIs.
+    document.addEventListener('click', function(e){
+      // placeholder para futuras interações
+    });
+  </script>
+</body>
+</html>
